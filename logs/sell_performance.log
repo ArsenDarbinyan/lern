@@ -1,0 +1,183 @@
+2025-09-25 19:58:34 - main - INFO - main:532 - 🚀 НАЧАЛО ТЕСТА ПРОДАЖИ ТОКЕНОВ
+2025-09-25 19:58:34 - __main__ - INFO - test_token_sell:250 - 🚀 Запуск теста реальной продажи токена
+2025-09-25 19:58:34 - __main__ - INFO - test_token_sell:256 - 🧪 Шаг 1: Создание TokenInfo для продажи
+2025-09-25 19:58:34 - performance - INFO - measure_sync:49 - ⏱️ Начало: TokenInfo.from_listener_data
+2025-09-25 19:58:34 - performance - INFO - measure_sync:51 - ✅ Завершено: TokenInfo.from_listener_data
+2025-09-25 19:58:34 - performance - INFO - measure_sync:71 - ⏱️ TokenInfo.from_listener_data: 1.20ms
+2025-09-25 19:58:34 - __main__ - INFO - test_token_sell:296 - ✅ TokenInfo создан: LIFE (8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump)
+2025-09-25 19:58:34 - __main__ - INFO - test_token_sell:299 - 🧪 Шаг 2: Инициализация MainTrader
+2025-09-25 19:58:34 - MainTrader - INFO - __init__:75 - 🤖 MainTrader инициализирован
+2025-09-25 19:58:34 - MainTrader - INFO - __init__:76 - 📊 Конфигурация: TradeConfig(listener_data=None, sol_amount=0.0001, slippage_percent=5.0, monitoring_time_seconds=60, take_profit_percent=50.0, stop_loss_percent=20.0, check_interval_seconds=2.0, rpc_endpoint='https://api.mainnet-beta.solana.com', private_key='57a7gynJLzCSu1iEkG6aexwk8bRopdjVFH8tQaA9ENbLbDkGzRAVWBhY3HyCWKdedjqKvZ4gHsQbLKKJckAS4VRr', log_level='INFO', log_to_file=True)
+2025-09-25 19:58:34 - performance - INFO - measure_async:83 - ⏱️ Начало: MainTrader.setup
+2025-09-25 19:58:34 - MainTrader - INFO - setup:117 - 🔧 Инициализация компонентов бота...
+2025-09-25 19:58:34 - MainTrader - INFO - setup:120 - 📡 Подключение к Solana RPC...
+2025-09-25 19:58:35 - MainTrader - INFO - setup:127 - ✅ RPC подключен: ok
+2025-09-25 19:58:35 - MainTrader - INFO - setup:130 - 👛 Загрузка кошелька...
+2025-09-25 19:58:35 - MainTrader - INFO - setup:138 - ✅ Кошелек загружен: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 19:58:35 - MainTrader - INFO - setup:142 - 💰 Баланс кошелька: 1.019088 SOL
+2025-09-25 19:58:35 - MainTrader - INFO - setup:148 - 🔧 Инициализация вспомогательных компонентов...
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - __init__:44 - AddressProvider инициализирован (новая версия)
+2025-09-25 19:58:35 - address_provider - INFO - __init__:44 - AddressProvider инициализирован (новая версия)
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - __init__:66 - InstructionBuilder инициализирован (новая версия)
+2025-09-25 19:58:35 - MainTrader - INFO - setup:154 - 💼 Инициализация торговых компонентов...
+2025-09-25 19:58:35 - trading.simple_buyer - INFO - __init__:52 - SimpleBuyer инициализирован
+2025-09-25 19:58:35 - trading.simple_seller - INFO - __init__:53 - SimpleSeller инициализирован
+2025-09-25 19:58:35 - trading.simple_tpsl_manager - INFO - __init__:59 - SimpleTpSlManager инициализирован
+2025-09-25 19:58:35 - cleanup.simple_cleanup - INFO - __init__:52 - SimpleCleanup инициализирован
+2025-09-25 19:58:35 - MainTrader - INFO - setup:172 - ✅ Все компоненты инициализированы успешно!
+2025-09-25 19:58:35 - performance - INFO - measure_async:85 - ✅ Завершено: MainTrader.setup
+2025-09-25 19:58:35 - performance - INFO - measure_async:105 - ⏱️ MainTrader.setup: 603.09ms
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:326 - ✅ MainTrader инициализирован
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:329 - 🧪 Шаг 3: Проверка баланса токенов
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:332 - 💼 Кошелек: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:335 - 🔍 Проверка баланса SOL для комиссий...
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:341 - 💰 Баланс SOL: 1.019088 SOL (1,019,087,777 lamports)
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:355 - ✅ Достаточно SOL для комиссий: 1.019088 SOL
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:358 - 🔍 Получение реального баланса токенов...
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:361 - 💰 Реальный баланс токенов LIFE: 1.099952
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:383 - ✅ Будем продавать ВСЕ токены: 1.099952 LIFE
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:386 - 🧪 Шаг 4: Расчет параметров для продажи ВСЕХ токенов
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:390 - 💰 Баланс в базовых единицах: 1,099,952 микротокенов
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - __init__:44 - AddressProvider инициализирован (новая версия)
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:397 - 🔍 Проверка статуса bonding curve...
+2025-09-25 19:58:35 - pumpfun.address_provider - DEBUG - derive_bonding_curve:204 - Bonding curve для 8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - check_bonding_curve_status:540 - 🔍 Проверка статуса bonding curve: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:403 - 📊 Статус bonding curve:
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:404 -    Активна: True
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:405 -    Завершена: False
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:420 - 🔍 Попытка получения реального состояния bonding curve...
+2025-09-25 19:58:35 - pumpfun.address_provider - DEBUG - derive_bonding_curve:204 - Bonding curve для 8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - get_bonding_curve_state_async:586 - 🔍 Получение состояния bonding curve: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - get_bonding_curve_state_async:648 - ✅ Bonding curve данные успешно распарсены
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - get_bonding_curve_state_async:649 -    Virtual SOL: 36.522770
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - get_bonding_curve_state_async:650 -    Virtual Tokens: 881,367,996.80
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - get_bonding_curve_state_async:651 -    Real SOL: 6.522770
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - get_bonding_curve_state_async:652 -    Real Tokens: 601,467,996.80
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:426 - ✅ Получено реальное состояние bonding curve
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:427 -    Virtual SOL reserves: 36.522769939
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:428 -    Virtual Token reserves: 881,367,996.796688
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:429 -    Real SOL reserves: 6.522769939
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:430 -    Real Token reserves: 601,467,996.796688
+2025-09-25 19:58:35 - performance - INFO - measure_sync:49 - ⏱️ Начало: AddressProvider.calculate_sell_amount_and_min_sol
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:420 - 💰 Расчет продажи:
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:421 -    Баланс токенов: 1,099,952 (1.10)
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:430 - 🔍 [DEBUG] ПОЛНАЯ ОТЛАДКА ДАННЫХ ДЛЯ ПРОДАЖИ:
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:431 -    [DEBUG] Токены для продажи (raw units): 1099952
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:432 -    [DEBUG] Токены для продажи {'virtual_sol_reserves': 36.522769939, 'virtual_token_reserves': 881367996.796688, 'real_sol_reserves': 6.522769939, 'real_token_reserves': 601467996.796688, 'complete': False} (float): 1.099952
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:433 -    [DEBUG] Токены для продажи 36.522769939 (float): 1.099952
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:434 -    [DEBUG] Decimals токена: 6 (стандарт pump.fun)
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:435 -    [DEBUG] Virtual SOL reserves (SOL): 36.522769939
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:436 -    [DEBUG] Virtual SOL reserves (lamports): 36,522,769,939
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:437 -    [DEBUG] Virtual Token reserves (tokens): 881,367,996.80
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:438 -    [DEBUG] Virtual Token reserves (raw units): 881,367,996,796,688
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:439 -    [DEBUG] Real SOL reserves (SOL): 6.522769939
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:440 -    [DEBUG] Real SOL reserves (lamports): 6,522,769,939
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:441 -    [DEBUG] Real Token reserves (tokens): 601,467,996.80
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:442 -    [DEBUG] Complete: False
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:445 -    [DEBUG] РУЧНОЙ РАСЧЕТ CONSTANT PRODUCT:
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:447 -    [DEBUG] Константа k: 32,190,000,578.60
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:450 -    [DEBUG] Новые virtual tokens после продажи: 881,367,997.896639943123
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:453 -    [DEBUG] Новые virtual SOL после продажи: 36.522769893419
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:456 -    [DEBUG] Ручной расчет SOL out: 0.000000045581
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:457 -    [DEBUG] Ручной расчет lamports: 45
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:476 -    [DEBUG] CurveManager SOL out: 0.000000045581
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:477 -    [DEBUG] CurveManager lamports: 45
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:478 -    [DEBUG] CurveManager цена за токен: 0.000000041439 SOL
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:493 -    SOL в lamports (точный): 45
+2025-09-25 19:58:35 - pumpfun.address_provider - WARNING - calculate_sell_amount_and_min_sol:501 - ⚠️ Bonding curve дает слишком мало: 42 lamports
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:503 - 🔄 Установлен минимальный порог: 42 lamports
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:512 -    SOL в lamports: 45
+2025-09-25 19:58:35 - pumpfun.address_provider - INFO - calculate_sell_amount_and_min_sol:513 -    Min SOL (итоговый): 42
+2025-09-25 19:58:35 - performance - INFO - measure_sync:51 - ✅ Завершено: AddressProvider.calculate_sell_amount_and_min_sol
+2025-09-25 19:58:35 - performance - INFO - measure_sync:71 - ⏱️ AddressProvider.calculate_sell_amount_and_min_sol: 2.24ms
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:447 - 🎯 Продаем ВСЕ токены:
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:448 -    Token amount: 1,099,952 (1.10 токенов)
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:449 -    Min SOL output: 42 lamports (0.000000 SOL)
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:454 - 📊 Ожидаемый результат продажи:
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:455 -    Текущий SOL баланс: 1.019087777 SOL
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:456 -    Ожидаемый доход: 0.000000042 SOL
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:457 -    Итоговый баланс: 1.019087819 SOL
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:466 - 🧪 Шаг 5: Продажа ВСЕХ токенов
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:472 - 🔍 [DEBUG] ПЕРЕДАЕМ В SIMPLESELLER:
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:473 -    [DEBUG] token_amount (raw): 1,099,952
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:474 -    [DEBUG] tokens_to_sell (float): 1.099952
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:475 -    [DEBUG] min_sol_output (lamports): 42
+2025-09-25 19:58:35 - performance - INFO - measure_async:83 - ⏱️ Начало: SimpleSeller.sell_token
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:81 - 💰 Начинаем продажу токена LIFE (8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump)
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:86 - sell_token 1  1099952
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:92 - sell_token 2
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - _get_token_balance:329 - Баланс токенов: 1.099952
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:100 - sell_token 3
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:105 - 📊 Продаем точное количество: 1099952 токенов
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:131 - 📊 Используем данные от слушателя для продажи
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:132 -    Bonding Curve: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:133 -    Associated BC: 9uHjrdNU1TNgemXuiqughqUZwZ4nzH8yk9CDLKSFjWsq
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:137 -  sell_token 4 1099952
+2025-09-25 19:58:35 - pumpfun.instruction_builder - DEBUG - calculate_slippage_amounts:463 - Slippage расчет: base=1099952, slippage=5.0%, min=1044954.3999999999, max=1154949.6
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:143 - 🔍 [DEBUG] ДАННЫЕ ДЛЯ ТРАНЗАКЦИИ:
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:144 -    [DEBUG] tokens_to_sell (float): 1099952
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:145 -    [DEBUG] estimated_sol (SOL): 1099952.000000000000
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:146 -    [DEBUG] min_sol_output (SOL): 1044954.399999999907
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:152 -    [DEBUG] token_amount_raw (микротокены): 1,099,952
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:153 -    [DEBUG] min_sol_output_lamports: 1,044,954
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - sell_token:156 - Создание sell инструкции
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:348 - build_sell_instruction 1
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:349 - Создание sell инструкции: mint=8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump, token_amount=1099952
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:352 - build_sell_instruction 2
+2025-09-25 19:58:35 - address_provider - DEBUG - derive_bonding_curve:204 - Bonding curve для 8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - address_provider - DEBUG - derive_bonding_curve:204 - Bonding curve для 8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump: 7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - address_provider - DEBUG - derive_associated_bonding_curve:233 - Associated bonding curve: 9uHjrdNU1TNgemXuiqughqUZwZ4nzH8yk9CDLKSFjWsq
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:354 - build_sell_instruction 3
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:362 - build_sell_instruction 4
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:383 - 🔍 СТРУКТУРА SELL ИНСТРУКЦИИ (14 аккаунтов):
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 0] readonly           4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 1] WRITABLE          62qc2CNXwrYqQScmEdiZFFAnJR262PxWEuNQtxfafNgV
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 2] readonly           8EtcEFtDKpkHMvq3ZWnGncJ8Ggf2WkJyriwpAkfhpump
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 3] WRITABLE          7VKELaECTNLyhruAZWfBgrre41DsKYXz62CwARWMvyTi
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 4] WRITABLE          9uHjrdNU1TNgemXuiqughqUZwZ4nzH8yk9CDLKSFjWsq
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 5] WRITABLE          2SDKbwJzcVaHMpkqps8LwypvLSXHt29AnUSPQ6rnL9QX
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 6] WRITABLE SIGNER   4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 7] readonly           11111111111111111111111111111111
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 8] WRITABLE          8zGuRsP6tU3MWGthPCACo6WpZfY5inJVQBqj5pD9dNpH
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [ 9] readonly           TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [10] readonly           Ce6TQqeHC9p8KetsN6JsjHK7UTZk7nasjjnr7XxXp9F1
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [11] readonly           6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [12] WRITABLE          8Wf5TiAheLUqBrKXeYg2JtAFFMWtKdG2BSFgqUcPVwTt
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:387 -    [13] readonly           pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ
+2025-09-25 19:58:35 - pumpfun.instruction_builder - INFO - build_sell_instruction:395 - ✅ Sell инструкция создана с 12 аккаунтами (официальная структура IDL)
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:163 - sell_token 5
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - sell_token:169 -  sell  instruction 2 
+2025-09-25 19:58:35 - trading.simple_seller - INFO - sell_token:170 - 🔄 Попытка продажи #1/1
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - _execute_sell_transaction:222 - Получение blockhash
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - _execute_sell_transaction:235 - Добавление priority fee
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - _execute_sell_transaction:246 - Создание и подписание транзакции
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - _execute_sell_transaction:257 - Отправка транзакции
+2025-09-25 19:58:35 - trading.simple_seller - INFO - _execute_sell_transaction:269 - 📤 Транзакция отправлена: 24ZbYjFU7FoCfSsd66Rqrw7is2z7FHwQGdMHxCPgPttTLZDoVU86LNSAdKPMProvP4fRj75BPvpTw688A2UqwRRp
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - _execute_sell_transaction:274 - Ожидание подтверждения транзакции
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - sell_token:176 -  sell  instruction 3 
+2025-09-25 19:58:35 - trading.simple_seller - WARNING - sell_token:181 - ❌ Попытка #1 неудачна: Транзакция не найдена
+2025-09-25 19:58:35 - trading.simple_seller - DEBUG - sell_token:186 -  sell  instruction 4 
+2025-09-25 19:58:35 - trading.simple_seller - ERROR - sell_token:195 - Не удалось продать токен после 1 попыток
+2025-09-25 19:58:35 - performance - INFO - measure_async:85 - ✅ Завершено: SimpleSeller.sell_token
+2025-09-25 19:58:35 - performance - INFO - measure_async:105 - ⏱️ SimpleSeller.sell_token: 355.69ms
+2025-09-25 19:58:35 - __main__ - INFO - test_token_sell:492 - 📊 Результат продажи: SellResult(success=False, transaction_signature=None, sol_received=None, tokens_sold=None, error_message='Не удалось продать токен после 1 попыток', gas_used=None)
+2025-09-25 19:58:35 - __main__ - WARNING - test_token_sell:500 - ❌ Продажа неудачна: Не удалось продать токен после 1 попыток
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:113 - ================================================================================
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:114 - 📊 ОТЧЕТ О ПРОИЗВОДИТЕЛЬНОСТИ
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:115 - ================================================================================
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:123 - ✅ TokenInfo.from_listener_data: 1.20ms
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:123 - ✅ MainTrader.setup: 603.09ms
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:123 - ✅ AddressProvider.calculate_sell_amount_and_min_sol: 2.24ms
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:123 - ✅ SimpleSeller.sell_token: 355.69ms
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:134 - --------------------------------------------------------------------------------
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:135 - 📈 Общее время выполнения: 962.22ms (0.962s)
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:136 - ✅ Успешных операций: 4
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:137 - ❌ Неудачных операций: 0
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:138 - 📊 Процент успеха: 100.0%
+2025-09-25 19:58:35 - performance_report - INFO - print_performance_report:139 - ================================================================================
+2025-09-25 19:58:35 - performance - INFO - save_metrics_to_json:165 - 📁 Метрики сохранены в: logs\sell_performance_metrics.json
+2025-09-25 19:58:35 - asyncio - ERROR - default_exception_handler:1865 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000002237F9D01A0>
+2025-09-25 19:58:35 - asyncio - ERROR - default_exception_handler:1865 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000002237F967D70>, 1106970.1925057)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000002237F9D02F0>

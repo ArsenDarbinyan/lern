@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "total_functions": 7,
+    "successful_calls": 7,
+    "failed_calls": 0,
+    "total_time_ms": 5993.185899453238,
+    "average_time_ms": 856.1694142076054
+  },
+  "slowest_functions": [
+    {
+      "name": "SimpleBuyer.buy_token",
+      "duration_ms": 5610.574099933729,
+      "percentage": 93.61588634261429
+    },
+    {
+      "name": "MainTrader.setup",
+      "duration_ms": 293.4872000478208,
+      "percentage": 4.897014792659707
+    },
+    {
+      "name": "SimpleClient.get_balance",
+      "duration_ms": 82.90089992806315,
+      "percentage": 1.3832526025202432
+    },
+    {
+      "name": "SimpleClient.close",
+      "duration_ms": 4.368399968370795,
+      "percentage": 0.07288944547455681
+    },
+    {
+      "name": "MainTrader.creation",
+      "duration_ms": 1.037099864333868,
+      "percentage": 0.01730465034345895
+    },
+    {
+      "name": "TokenInfo.from_listener_data",
+      "duration_ms": 0.6881998851895332,
+      "percentage": 0.011483039183755641
+    },
+    {
+      "name": "TradeConfig.creation",
+      "duration_ms": 0.12999982573091984,
+      "percentage": 0.0021691272039931183
+    }
+  ],
+  "failed_functions": [],
+  "detailed_metrics": [
+    {
+      "name": "TokenInfo.from_listener_data",
+      "duration_ms": 0.6881998851895332,
+      "success": true,
+      "error": null
+    },
+    {
+      "name": "TradeConfig.creation",
+      "duration_ms": 0.12999982573091984,
+      "success": true,
+      "error": null
+    },
+    {
+      "name": "MainTrader.creation",
+      "duration_ms": 1.037099864333868,
+      "success": true,
+      "error": null
+    },
+    {
+      "name": "MainTrader.setup",
+      "duration_ms": 293.4872000478208,
+      "success": true,
+      "error": null
+    },
+    {
+      "name": "SimpleClient.get_balance",
+      "duration_ms": 82.90089992806315,
+      "success": true,
+      "error": null
+    },
+    {
+      "name": "SimpleBuyer.buy_token",
+      "duration_ms": 5610.574099933729,
+      "success": true,
+      "error": null
+    },
+    {
+      "name": "SimpleClient.close",
+      "duration_ms": 4.368399968370795,
+      "success": true,
+      "error": null
+    }
+  ]
+}

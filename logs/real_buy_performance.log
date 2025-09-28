@@ -1,0 +1,184 @@
+2025-09-25 16:44:32 - main - INFO - main:407 - 🚀 НАЧАЛО ТЕСТА РЕАЛЬНОЙ ПОКУПКИ
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:236 - 🧪 Шаг 1: Создание TokenInfo из данных слушателя
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:82 - ⏱️  Начало выполнения: TokenInfo.from_listener_data
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:84 - ✅ Завершено: TokenInfo.from_listener_data
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:104 - 📊 TokenInfo.from_listener_data: 0.69 мс
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:279 - ✅ TokenInfo создан: Q4
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:282 - 🧪 Шаг 2: Создание конфигурации торгового бота
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:82 - ⏱️  Начало выполнения: TradeConfig.creation
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:84 - ✅ Завершено: TradeConfig.creation
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:104 - 📊 TradeConfig.creation: 0.13 мс
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:299 - ✅ Конфигурация создана: 0.005 SOL
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:302 - 🧪 Шаг 3: Инициализация торгового бота
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:82 - ⏱️  Начало выполнения: MainTrader.creation
+2025-09-25 16:44:32 - MainTrader - INFO - __init__:75 - 🤖 MainTrader инициализирован
+2025-09-25 16:44:32 - MainTrader - INFO - __init__:76 - 📊 Конфигурация: TradeConfig(listener_data={'name': 'The Best Quarter', 'symbol': 'Q4', 'uri': 'https://ipfs.io/ipfs/bafkreidmwswqint24gqdix2psvcrlx2jwkcamn7c4o3niy4xigzhlwj6my', 'mint': '7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump', 'bondingCurve': 'Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY', 'associatedBondingCurve': 'EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5', 'user': 'HS6AJXXXGdmHNEjfsvJ3Xy7ygSLYf7h3EZWTmBJ4heso'}, sol_amount=0.005, slippage_percent=15.0, monitoring_time_seconds=60, take_profit_percent=200.0, stop_loss_percent=50.0, check_interval_seconds=2.0, rpc_endpoint='https://mainnet.helius-rpc.com/?api-key=e6fa031e-699e-49ed-9672-4582bdb4950d', private_key='57a7gynJLzCSu1iEkG6aexwk8bRopdjVFH8tQaA9ENbLbDkGzRAVWBhY3HyCWKdedjqKvZ4gHsQbLKKJckAS4VRr', log_level='DEBUG', log_to_file=True)
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:84 - ✅ Завершено: MainTrader.creation
+2025-09-25 16:44:32 - performance - INFO - measure_sync_function:104 - 📊 MainTrader.creation: 1.04 мс
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:311 - 🧪 Шаг 4: Настройка компонентов бота
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:48 - ⏱️  Начало выполнения: MainTrader.setup
+2025-09-25 16:44:32 - MainTrader - INFO - setup:117 - 🔧 Инициализация компонентов бота...
+2025-09-25 16:44:32 - MainTrader - INFO - setup:120 - 📡 Подключение к Solana RPC...
+2025-09-25 16:44:32 - MainTrader - INFO - setup:127 - ✅ RPC подключен: ok
+2025-09-25 16:44:32 - MainTrader - INFO - setup:130 - 👛 Загрузка кошелька...
+2025-09-25 16:44:32 - MainTrader - INFO - setup:138 - ✅ Кошелек загружен: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 16:44:32 - MainTrader - INFO - setup:142 - 💰 Баланс кошелька: 1.021198 SOL
+2025-09-25 16:44:32 - MainTrader - INFO - setup:148 - 🔧 Инициализация вспомогательных компонентов...
+2025-09-25 16:44:32 - pumpfun.address_provider - INFO - __init__:44 - AddressProvider инициализирован (новая версия)
+2025-09-25 16:44:32 - address_provider - INFO - __init__:44 - AddressProvider инициализирован (новая версия)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - __init__:66 - InstructionBuilder инициализирован (новая версия)
+2025-09-25 16:44:32 - MainTrader - INFO - setup:154 - 💼 Инициализация торговых компонентов...
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - __init__:52 - SimpleBuyer инициализирован
+2025-09-25 16:44:32 - trading.simple_seller - INFO - __init__:53 - SimpleSeller инициализирован
+2025-09-25 16:44:32 - trading.simple_tpsl_manager - INFO - __init__:59 - SimpleTpSlManager инициализирован
+2025-09-25 16:44:32 - cleanup.simple_cleanup - INFO - __init__:52 - SimpleCleanup инициализирован
+2025-09-25 16:44:32 - MainTrader - INFO - setup:172 - ✅ Все компоненты инициализированы успешно!
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:50 - ✅ Завершено: MainTrader.setup
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:70 - 📊 MainTrader.setup: 293.49 мс
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:321 - ✅ Все компоненты настроены успешно
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:324 - 🧪 Шаг 5: Проверка баланса кошелька
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:48 - ⏱️  Начало выполнения: SimpleClient.get_balance
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:50 - ✅ Завершено: SimpleClient.get_balance
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:70 - 📊 SimpleClient.get_balance: 82.90 мс
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:333 - 💰 Баланс кошелька: 1.021198 SOL
+2025-09-25 16:44:32 - real_buy_test - INFO - test_real_token_purchase:339 - 🧪 Шаг 6: РЕАЛЬНАЯ ПОКУПКА ТОКЕНА
+2025-09-25 16:44:32 - real_buy_test - WARNING - test_real_token_purchase:340 - ⚠️  ВНИМАНИЕ: Начинается реальная покупка!
+2025-09-25 16:44:32 - performance - INFO - measure_async_function:48 - ⏱️  Начало выполнения: SimpleBuyer.buy_token
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:73 - 🔵 [START] buy_token
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:76 - 🔍 Проверка входных параметров:
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:77 -   token_info: TokenInfo(symbol=Q4, mint=7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump) (type: <class 'core.token_info.TokenInfo'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:78 -   sol_amount: 0.005 (type: <class 'float'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:83 - 🔍 Проверка атрибутов token_info:
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:84 -   symbol: Q4 (type: <class 'str'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:85 -   mint: 7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:86 -   bonding_curve: Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:87 -   associated_bonding_curve: EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5 (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:89 - 🔍 Проверка wallet:
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:90 -   wallet: <core.simple_wallet.SimpleWallet object at 0x000001DBE2209BE0> (type: <class 'core.simple_wallet.SimpleWallet'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:91 -   wallet.is_loaded(): True
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:95 -   wallet_pubkey: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:100 - 💰 Сумма: 0.005 SOL, Slippage: 15.0%
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:115 - Проверка объектов на None:
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:116 -   mint_pubkey: 7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:117 -   wallet_pubkey: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:118 -   bonding_curve: Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:119 -   associated_bonding_curve: EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5 (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:136 -    User Wallet: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:137 -    User ATA: 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:139 - 📊 Используем данные от слушателя:
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:140 -    Mint: 7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:141 -    Bonding Curve: Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:142 -    Associated BC: EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:143 -    User ATA: 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:145 - Bonding curve: Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:146 - User ATA: 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - calculate_slippage_amounts:463 - Slippage расчет: base=5000000, slippage=15.0%, min=4250000.0, max=5750000.0
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _check_ata_exists:373 - 🔵 [START] _check_ata_exists: 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _check_ata_exists:383 - 🔍 Проверяем ATA с параметрами: ['6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb', {'encoding': 'base64', 'commitment': 'confirmed'}]
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _check_ata_exists:385 - 📥 Ответ RPC: True
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _check_ata_exists:390 - ATA 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb не существует
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:156 - 🔍 ATA существует: False
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:165 - 🔧 ATA не существует, создаем инструкцию создания
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:166 -    Payer: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:167 -    Owner: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:168 -    Mint: 7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:169 -    Expected ATA: 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:180 - ✅ ATA инструкция создана
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - buy_token:185 - Создание buy инструкции
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - build_buy_instruction:125 - 🔵 [START] build_buy_instruction: mint=7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump, sol_amount=5000000
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - build_buy_instruction:129 - Получение аккаунтов для buy инструкции...
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - build_buy_instruction:131 - 1
+2025-09-25 16:44:32 - address_provider - INFO - get_buy_instruction_accounts:58 - Получение аккаунтов для buy инструкции: mint=7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump
+2025-09-25 16:44:32 - address_provider - INFO - _get_additional_accounts:124 - {'name': 'The Best Quarter', 'symbol': 'Q4', 'uri': 'https://ipfs.io/ipfs/bafkreidmwswqint24gqdix2psvcrlx2jwkcamn7c4o3niy4xigzhlwj6my', 'mint': '7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump', 'bonding_curve': 'Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY', 'associated_bonding_curve': 'EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5', 'user': 'HS6AJXXXGdmHNEjfsvJ3Xy7ygSLYf7h3EZWTmBJ4heso', 'creator': 'HS6AJXXXGdmHNEjfsvJ3Xy7ygSLYf7h3EZWTmBJ4heso', 'creator_vault': 'Ha2AN5MKn6W89J5GgTLYHoMFjhYHK4cuJPZ4n4Tk9eas', 'creation_timestamp': None}
+2025-09-25 16:44:32 - address_provider - DEBUG - _get_additional_accounts:132 - Дополнительные аккаунты: ['bonding_curve', 'associated_bonding_curve', 'creator_vault']
+2025-09-25 16:44:32 - address_provider - DEBUG - derive_global_volume_accumulator:270 - Global volume accumulator: Hq2wp8uJ9jCPsYgNHex8RtqdvMPfVGoYwjvF1ATiwn2Y
+2025-09-25 16:44:32 - address_provider - DEBUG - derive_user_volume_accumulator:280 - User volume accumulator: 2e9ibSyTM8dG64rJR1bwiW386qggi63fETWuYd6Cu2Fw
+2025-09-25 16:44:32 - address_provider - DEBUG - get_buy_instruction_accounts:91 - Создано 14 аккаунтов для buy инструкции
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - build_buy_instruction:133 - Получены аккаунты: 14 штук
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - build_buy_instruction:134 - 1   5000000  ////////////5750000.0
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - build_buy_instruction:136 - Создание buy инструкции...
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:164 - 🔵 [START] _create_buy_instruction
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:165 - Входные параметры:
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:166 -   accounts_dict: 14 аккаунтов
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:167 -   user: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:168 -   sol_amount: 5000000
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:169 -   max_sol_cost: 5750000
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:179 - Создание instruction_data...
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:180 - BUY_DISCRIMINATOR: b'f\x06=\x12\x01\xda\xeb\xea'
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:181 - sol_amount: 5000000 (type: <class 'int'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:182 - max_sol_cost: 5750000 (type: <class 'int'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:189 - instruction_data создан успешно
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:193 - Создание списка аккаунтов...
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:194 - 🔍 Проверка accounts_dict на None значения:
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   global: 4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   fee: CebN5WGQ4jvEPvsVU4EoHEpgzq1VV7AbicfhtW4xC9iM (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   mint: 7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   bonding_curve: Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   associated_bonding_curve: EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5 (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   user_token_account: 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   user: 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   system_program: 11111111111111111111111111111111 (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   token_program: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   creator_vault: Ha2AN5MKn6W89J5GgTLYHoMFjhYHK4cuJPZ4n4Tk9eas (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   event_authority: Ce6TQqeHC9p8KetsN6JsjHK7UTZk7nasjjnr7XxXp9F1 (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   program: 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   global_volume_accumulator: Hq2wp8uJ9jCPsYgNHex8RtqdvMPfVGoYwjvF1ATiwn2Y (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:196 -   user_volume_accumulator: 2e9ibSyTM8dG64rJR1bwiW386qggi63fETWuYd6Cu2Fw (type: <class 'solders.pubkey.Pubkey'>)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:227 - 🔍 ДИАГНОСТИКА BUY ИНСТРУКЦИИ:
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:228 - 📊 Количество аккаунтов: 16
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 1] 4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 2] CebN5WGQ4jvEPvsVU4EoHEpgzq1VV7AbicfhtW4xC9iM (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 3] 7rK9PapR78hTd4qQJqpfKzwF9q4U2gAEDYJmAeDspump (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 4] Ciqk8e2acXfaySGCUENwKkujkcXeNGyh8esqHEfuGjwY (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 5] EFKDt7FNoX4xXpYBJcd7Ni7b7Z6L27aCZXNZy98kGUm5 (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 6] 6Yzk9YKVHLixEzrRAmFxXTUZ9PhQpipjkjYMEtus1aLb (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 7] 4CLdKNcrEJM6f1Le59omrUqoSVMpTutoc6LefPAZN6sA (signer=True, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 8] 11111111111111111111111111111111 (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [ 9] TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [10] Ha2AN5MKn6W89J5GgTLYHoMFjhYHK4cuJPZ4n4Tk9eas (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [11] Ce6TQqeHC9p8KetsN6JsjHK7UTZk7nasjjnr7XxXp9F1 (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [12] 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [13] Hq2wp8uJ9jCPsYgNHex8RtqdvMPfVGoYwjvF1ATiwn2Y (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [14] 2e9ibSyTM8dG64rJR1bwiW386qggi63fETWuYd6Cu2Fw (signer=False, writable=True)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [15] 8Wf5TiAheLUqBrKXeYg2JtAFFMWtKdG2BSFgqUcPVwTt (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:230 -   [16] pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ (signer=False, writable=False)
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:232 - 📦 Размер данных инструкции: 24 байт
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:233 - 🏷️  Discriminator: 66063d1201daebea
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:234 - 💰 SOL amount: 5000000
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - _create_buy_instruction:235 - 💸 Max SOL cost: 5750000
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - _create_buy_instruction:237 - 🟢 [END] _create_buy_instruction успешно завершен
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - build_buy_instruction:143 - 1
+2025-09-25 16:44:32 - pumpfun.instruction_builder - DEBUG - build_buy_instruction:144 - Buy инструкция создана успешно
+2025-09-25 16:44:32 - pumpfun.instruction_builder - INFO - build_buy_instruction:146 - 🟢 [END] build_buy_instruction успешно завершен
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - buy_token:203 - 🔄 Попытка покупки #1/1
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - _execute_buy_transaction:254 - 🔵 [START] _execute_buy_transaction
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _execute_buy_transaction:257 - Получение blockhash
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _execute_buy_transaction:262 - Получен blockhash: EaWQGdmtEZCWNgoRqXXJ88aUZgJeGsXBTWcSvEzedM2m
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _execute_buy_transaction:270 - Добавление priority fee
+2025-09-25 16:44:32 - trading.simple_buyer - DEBUG - _execute_buy_transaction:281 - Создание и подписание транзакции
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - _execute_buy_transaction:293 - 📤 Отправка транзакции...
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - _execute_buy_transaction:295 - 📤 Ответ отправки: {'success': True, 'signature': '5wnyHVQyHhcUbAb3weG2HSXaoxocBzyKpYs4DM4F3cDFykbvPtScvchSZX982Pp6AtVsCLVvcPNKDddwDz5eWHKR'}
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - _execute_buy_transaction:310 - 📤 Транзакция отправлена: 5wnyHVQyHhcUbAb3weG2HSXaoxocBzyKpYs4DM4F3cDFykbvPtScvchSZX982Pp6AtVsCLVvcPNKDddwDz5eWHKR
+2025-09-25 16:44:32 - trading.simple_buyer - INFO - _execute_buy_transaction:313 - ⏳ Ожидание подтверждения транзакции (до 60 секунд)...
+2025-09-25 16:44:38 - trading.simple_buyer - INFO - _execute_buy_transaction:321 - ⏳ Попытка подтверждения #1: {'success': True, 'result': {'confirmationStatus': 'confirmed', 'confirmations': 1, 'err': None, 'slot': 369169910, 'status': {'Ok': None}}}
+2025-09-25 16:44:38 - trading.simple_buyer - INFO - _execute_buy_transaction:324 - ✅ Транзакция подтверждена: 5wnyHVQyHhcUbAb3weG2HSXaoxocBzyKpYs4DM4F3cDFykbvPtScvchSZX982Pp6AtVsCLVvcPNKDddwDz5eWHKR
+2025-09-25 16:44:38 - trading.simple_buyer - DEBUG - _estimate_tokens_received:451 - 🔵 [START] _estimate_tokens_received: 5000000
+2025-09-25 16:44:38 - trading.simple_buyer - DEBUG - _estimate_tokens_received:456 - Оценка полученных токенов: 5000000000000
+2025-09-25 16:44:38 - trading.simple_buyer - INFO - buy_token:210 - ✅ Покупка успешна! Signature: 5wnyHVQyHhcUbAb3weG2HSXaoxocBzyKpYs4DM4F3cDFykbvPtScvchSZX982Pp6AtVsCLVvcPNKDddwDz5eWHKR
+2025-09-25 16:44:38 - performance - INFO - measure_async_function:50 - ✅ Завершено: SimpleBuyer.buy_token
+2025-09-25 16:44:38 - performance - INFO - measure_async_function:70 - 📊 SimpleBuyer.buy_token: 5610.57 мс
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:352 - 🔍 ДЕТАЛЬНЫЙ РЕЗУЛЬТАТ ПОКУПКИ:
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:353 -    Success: True
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:354 -    Error message: None
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:355 -    Transaction signature: 5wnyHVQyHhcUbAb3weG2HSXaoxocBzyKpYs4DM4F3cDFykbvPtScvchSZX982Pp6AtVsCLVvcPNKDddwDz5eWHKR
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:356 -    Tokens received: 5000000000000
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:357 -    SOL spent: 5000000
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:360 - 🎉 ПОКУПКА УСПЕШНА!
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:361 -    Транзакция: 5wnyHVQyHhcUbAb3weG2HSXaoxocBzyKpYs4DM4F3cDFykbvPtScvchSZX982Pp6AtVsCLVvcPNKDddwDz5eWHKR
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:362 -    Получено токенов: 5000000000000
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:363 -    Потрачено SOL: 5000000
+2025-09-25 16:44:38 - performance - INFO - measure_async_function:48 - ⏱️  Начало выполнения: SimpleClient.close
+2025-09-25 16:44:38 - performance - INFO - measure_async_function:50 - ✅ Завершено: SimpleClient.close
+2025-09-25 16:44:38 - performance - INFO - measure_async_function:70 - 📊 SimpleClient.close: 4.37 мс
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:374 - 🧪 Шаг 7: Генерация отчета о производительности
+2025-09-25 16:44:38 - real_buy_test - INFO - test_real_token_purchase:383 - 📊 Отчет сохранен в logs/performance_report.json
